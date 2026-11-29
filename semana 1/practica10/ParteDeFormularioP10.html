@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ASIR Solutions - Soporte Técnico</title>
+</head>
+<body>
+
+  <!-- Cabecera y navegación -->
+  <header>
+    <h1>ASIR Solutions</h1>
+    <nav>
+      <ul>
+        <li><a href="base.html">Inicio y Servicios</a></li>
+        <li><a href="ParteDeFormulario.html">Soporte Técnico</a></li>
+        <li><a href="ParteDeContacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Formulario de incidencia -->
+  <main>
+    <section>
+      <h2>Formulario de soporte técnico</h2>
+      <p>Completa los datos para registrar tu incidencia informática.</p>
+
+      <form action="#" method="post">
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="fecha">Fecha de la incidencia:</label><br>
+        <input type="date" id="fecha" name="fecha" required><br><br>
+
+        <label for="servicio">Área afectada:</label><br>
+        <select id="servicio" name="servicio" required>
+          <option value="">Selecciona una opción</option>
+          <option value="sistemas">Sistemas</option>
+          <option value="redes">Redes</option>
+          <option value="seguridad">Seguridad</option>
+        </select><br><br>
+
+        <p>Urgencia:</p>
+        <input type="radio" id="normal" name="urgencia" value="normal" checked>
+        <label for="normal">Normal</label>
+        <input type="radio" id="urgente" name="urgencia" value="urgente">
+        <label for="urgente">Urgente</label><br><br>
+
+        <label for="descripcion">Descripción del problema:</label><br>
+        <textarea id="descripcion" name="descripcion" rows="4" cols="40" required></textarea><br><br>
+
+        <button type="submit">Enviar solicitud</button>
+        <button type="reset">Limpiar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>ASIR Solutions - Proyecto 1º ASIR</p>
+  </footer>
+
+</body>
+</html>

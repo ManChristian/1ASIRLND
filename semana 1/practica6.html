@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Soporte tecnico/registro de incidencias</title>
+</head>
+<body>
+    <h1>Registro de incidencia informatica</h1>
+
+    <form action="#" method="post">
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo">Correo electronico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="fecha">Fecha de la incidencia</label><br>
+        <input type="date" id="fecha" name="fecha" required><br><br>ç
+
+        <label for="tipo">Tipo de incidencia</label><br>
+        <select id="tipo" nombre="tipo" required>
+            <option value="">Selecciona una opcion...</option>
+            <option value="hardware">Hardware</option>
+            <option value="software">Software</option>
+            <option value="red">Red/Internet</option>
+            <option value="otro">Otro</option>
+        </select><br><br>
+
+        <span>Urgencia:</span><br>
+        <input type="radio" id="baja" name="urgencia" value="baja" checked>
+        <label for="baja">Baja</label>
+        <input type="radio" id="media" name="urgencia" value="media">
+        <label for="media">Media</label>
+        <input type="radio" id="alta" name="urgencia" value="alta">
+        <label for="alta">Alta</label><br><br>
+
+        <label for="description">Descripcion del problema:</label><br>
+        <textarea id="descripcion" name="descripcion" rows="5" cols="40" required></textarea><br><br>
+
+        <input type="checkbox" id="reinicio" name="reinicio" value="si">
+        <label for="reinicio">He reiniciado el ordenador antes de enviar la incidencia</label><br><br>
+        
+        <button type="submit">Enviar solicitud</button>
+        <button type="reset">Limpiar el registro</button>
+    </form>
+</body>
+</html>
